@@ -11,6 +11,8 @@
 **Will this token survive the next 30 days?**
 Rug resistance. Pack loyalty. Liquidity runway. Dev integrity.
 
+**$OKAMI** — `BC6aD3hT4JXWu1G3typdrB4pfWEreyo121zKn3vyBAGS`
+
 </div>
 
 ---
